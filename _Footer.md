@@ -1,1 +1,1 @@
-myTech Blog
+myTechBlog
