@@ -1,4 +1,4 @@
-**Welcome to Dedy's Knowledge-Base wiki!**
+**Welcome to Dedy's Page**
 ***
 **Here you can find all the articles related to the technology**
 * Java Technology
